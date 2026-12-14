@@ -1,0 +1,22 @@
+# 编译产物
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.a
+*.lib
+build/
+out/
+dist/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
